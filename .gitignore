@@ -1,0 +1,6 @@
+person_search.db
+demo_images/
+__pycache__/
+*.pyc
+.DS_Store
+.env
